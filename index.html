@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Bluey | Browser Prototype</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+</head>
+<body>
+  <canvas id="renderCanvas"></canvas>
+
+  <div id="hud">
+    <div class="hud-title">3D Bluey</div>
+    <div id="statusText">Pointer: unlocked</div>
+    <div id="lockHint">Click inside the scene to lock the mouse</div>
+    <div class="hud-controls">
+      Move: Arrow Keys | Hold Shift + Arrow Keys to turn / look | Jump: Space | Crouch: C | Prone: Z | Lean: Q/E
+    </div>
+    <div class="hud-controls">
+      Interact: F | Drop: G | Inspect: T | Kick: V | Inspect rotate: I/J/K/L/U/O
+    </div>
+    <div id="keyStatusText" class="hud-controls">Keys: none</div>
+    <div id="gameplayHintText" class="hud-controls">Find hidden keys and unlock toy boxes</div>
+  </div>
+
+  <div id="reticle" aria-hidden="true"></div>
+  <div id="interactionPrompt">Click the scene to lock the mouse</div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
